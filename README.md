@@ -39,5 +39,5 @@ Each step shows the **input** (command), the **output** (actual result), and an 
 - **Where to run:** on the server, in one Bash session. Later steps use variables and functions from earlier ones.
 - **Hidden values:** keys and tokens are replaced with labels such as `<JWT>`.
 - **Lab objects:** names start with `hs_` or `hs-`. They still exist on the server, so create commands will fail if you run them again before cleanup.
-- **New terminal:** run `source /root/hs-scripts/resume.sh` (step 0-3) to continue with the existing lab.
-- **Cleanup:** `bash /root/hs-scripts/cleanup.sh` removes the lab objects. This script has not been tested yet.
+- **New terminal:** run `source resume.sh` to restore the variables and log in again (step 0-3).
+- **Cleanup:** run `bash cleanup.sh` to remove the lab objects. This script has not been tested yet.

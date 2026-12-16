@@ -72,7 +72,7 @@ Filesystem             Size  Used Avail Use% Mounted on
 **Input**
 
 ```bash
-source /root/hs-scripts/resume.sh
+source resume.sh
 ```
 
 **Output**
